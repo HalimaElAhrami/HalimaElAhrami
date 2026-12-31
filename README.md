@@ -15,11 +15,12 @@ I build projects in **C**, **C++** and **Arduino**, from small libraries to a ch
 
 <p>
   <a href="https://github.com/HalimaElAhrami/miniRT"><img src="https://raw.githubusercontent.com/HalimaElAhrami/miniRT/main/demo/miniRT.gif" alt="miniRT demo" height="220"></a>
-  <a href="https://github.com/HalimaElAhrami/HalimaElAhrami/blob/main/demo/car.mp4"><img src="https://raw.githubusercontent.com/alexcodes-cloud/Car_line_follower/main/demo/car.gif" alt="Video of the robot car following a line" height="220"></a>
   <a href="https://github.com/HalimaElAhrami/fract-ol"><img src="https://raw.githubusercontent.com/HalimaElAhrami/fract-ol/main/images/julia.png" alt="Julia fractal drawn by fract-ol" height="220"></a>
 </p>
 
-*Click the car to open the full video with sound.*
+**Car Line Follower**, the robot on the track:
+
+https://github.com/user-attachments/assets/16a0609d-51d0-48c9-8611-24f0c88f9122
 
 ## More projects
 
