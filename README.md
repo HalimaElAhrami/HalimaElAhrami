@@ -30,5 +30,3 @@ I build projects in **C**, **C++** and **Arduino**, from small libraries to a ch
 **Topics:** memory management, processes, threads, sockets, networking, computer graphics<br>
 **Hardware:** Arduino, sensors, motors<br>
 **Tools:** Git, Make, Linux
-
-<a href="https://badge.mediaplus.ma/"><img src="https://badge.mediaplus.ma/binary/h-el-ahr" alt="42 profile badge"></a>
